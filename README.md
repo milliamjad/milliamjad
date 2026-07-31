@@ -2,10 +2,6 @@
 
 ### BS Computer Science student building desktop apps, web apps & databases
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=milliamjad&label=Profile views&color=0e75b6&style=flat" alt="milliamjad" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=milliamjad" alt="milliamjad" /></a> </p>
-
 - 🔭 I'm currently working on **polishing my personal portfolio ,gaining experience by creating projects in real life and exploring more Python ,React + TypeScript projects**
 
 - 🌱 I'm currently learning **Advanced TypeScript & GraphQL, along with deeper database design and python and web concepts**
